@@ -1,0 +1,24 @@
+Ride Completed!
+Driver: Tashfia
+From: Azimpur
+To: UIU
+Distance: 5 km
+Rate: 20 BDT/km
+Total Fare: 100 BDT
+
+Ride Completed!
+Driver: Sakib
+From: Gulshan
+To: UIU
+Distance: 8 km
+Rate: 20 BDT/km
+Total Fare: 160 BDT
+
+Ride Completed!
+Driver: Sakib
+From: Azimpur
+To: UIU
+Distance: 5 km
+Rate: 20 BDT/km
+Total Fare: 100 BDT
+
